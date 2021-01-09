@@ -10,16 +10,18 @@ There is two required methods:
 
 Example: 
 ````
-    public class ExampleBot extends ClientFrame {
+public class ExampleBot extends ClientFrame {
 
     @Override
     public void onLoad() {
+        setToken(getConfig().getString("token"));
+
         registerEvents(
           new ChannelCreateListener()
         );
 
         setStatus(OnlineStatus.DO_NOT_DISTURB);
-        login(getConfig().getString("token"));
+        build();
     }
 
     public static void main(String[] args) {
@@ -27,8 +29,10 @@ Example:
 
         exampleBot.onLoad();
 
+        final Frame frame = exampleBot.getFrame();
     }
 
 }
+
 
 ````
