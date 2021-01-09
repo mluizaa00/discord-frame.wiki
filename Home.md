@@ -55,4 +55,4 @@ dependencies {
 
 ## **Wiki tree**
 
-* [Introduction of the Wrapper]( https://github.com/mluizaa00/discord-frame/wiki/Introduction-Wrapper)
+* [Introduction of the Wrapper]( https://github.com/mluizaa00/discord-frame/wiki/Introduction-to-the-Wrapper)
